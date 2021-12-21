@@ -10,4 +10,4 @@ Example 2 : Spell/WETH on ethereum chain
 https://api2.sushipro.io/?chainID=1&action=get_pair&pair=0xb5de0c3753b6e1b4dba616db82767f17513e6d4e
 
 Example 3 : Spell/WETH on arbitrum chain
-https://api2.sushipro.io/?chainID=&action=get_pair&pair=
+https://api2.sushipro.io/?chainID=42161&action=get_pair&pair=0x8f93Eaae544e8f5EB077A1e09C1554067d9e2CA8
